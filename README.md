@@ -1,4 +1,10 @@
 # instrumentation-bunyan
+
+> [!WARNING]
+> **This package is deprecated.** `@odigos/instrumentation-bunyan` is no longer maintained, and no new versions will be published to npm.
+> The code now ships inside the [Odigos](https://github.com/odigos-io/odigos) Node.js agent, so Odigos users don't need to do anything.
+> If you use this package directly, switch to the upstream [`@opentelemetry/instrumentation-bunyan`](https://www.npmjs.com/package/@opentelemetry/instrumentation-bunyan).
+
 Nodejs OpenTelemetry instrumentation for bunyan package in nodejs
 
 ## Background
